@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Brennan</h1>
-<h3 align="center">A passionate full stack developer from USA</h3>
+<h3 align="center">A full stack developer from USA</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=brennanmhr06&label=Profile%20views&color=0e75b6&style=flat" alt="brennanmhr06" /> </p>
 
@@ -7,11 +7,11 @@
 
 - 🔭 I’m currently working on [Guardian](https://github.com/Guardians-Stuff/Guardian)
 
-- 🌱 I’m currently learning **Elixir**
+- 🌱 I’m currently learning **nothing**
 
 - 👯 I’m looking to collaborate on [Guardian](https://github.com/Guardians-Stuff/Guardian)
 
-- 💬 Ask me about **anything gaming or development related**
+- 💬 Ask me about **anything development related**
 
 - ⚡ Fun fact **I think I am funny**
 
