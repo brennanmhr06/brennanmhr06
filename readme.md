@@ -7,6 +7,8 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=brennanmhr06&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
+[![Discord](https://lanyard.cnrad.dev/api/1546957962650591343?theme=dark&bg=1a1b26&borderRadius=10px&hideDiscrim=true&showDisplayName=true&idleMessage=Probably%20debugging%20something)](https://discord.com/users/1546957962650591343)
+
 </div>
 
 ## 👨‍💻 About Me
@@ -15,14 +17,6 @@
 - 🛡️ Creator and developer of **Guardian**.
 - 🤝 Open to collaborations and open-source contributions.
 - ⚡ Occasionally funny, frequently debugging.
-
-## 💬 Discord Presence
-
-<div align="center">
-
-[![Discord Presence](https://lanyard.cnrad.dev/api/1546957962650591343?theme=dark&bg=1a1b26&borderRadius=10px&hideDiscrim=true&showDisplayName=true&idleMessage=Probably%20debugging%20something)](https://discord.com/users/1546957962650591343)
-
-</div>
 
 ## 🚀 Featured Project
 
